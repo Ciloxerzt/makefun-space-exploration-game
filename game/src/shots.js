@@ -1,0 +1,1 @@
+export const shots=['launch','play','end'];
